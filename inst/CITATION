@@ -1,0 +1,16 @@
+citHeader("To cite ASRgenomics in publications use:")
+
+bibentry(
+  bibtype = "Manual",
+  title   = "ASRgenomics: Complementary Genomic Functions",
+  author  = c(
+    as.person("Salvador A. Gezan"),
+    as.person("Amanda Avelar de Oliveira"),
+    as.person("Giovanni Galli"),
+    as.person("Darren Murray")),
+  year     = 2026,
+  organization = "VSN International",
+  address = "Hemel Hempstead, United Kingdom",
+  note = paste("Version", meta$Version),
+  textVersion = paste0("Gezan, S.A., Oliveira, A.A., Galli, G., and Murray, D. 2026. ASRgenomics: Complementary Genomic Functions. Version ", meta$Version, ". VSN International, Hemel Hempstead, United Kingdom.")
+)
